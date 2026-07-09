@@ -1,0 +1,59 @@
+body{
+    background-color:rgb(0, 142, 142);
+}
+
+.col{
+    height: 120px;
+    width: 120px;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 56px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+    
+
+}
+.grid{
+    margin-top: 90px;
+    display: flex;
+    color: rgb(233, 218, 4);
+    justify-content: center;
+    align-items: center;
+    
+}
+
+h1{
+    text-align: center;
+    margin-top: 60px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 48px;
+    color: rgb(233, 218, 4);
+}
+
+button{
+    cursor: pointer;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100px;
+    height: 30px;
+    background-color: rgb(233, 218, 4);
+    border: 2px solid black;
+}
+
+.message{
+    font-size: xx-large;
+}
+
+.winner{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    margin-top: 55px;
+    display: none;
+    letter-spacing:1px;
+}
