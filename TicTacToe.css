@@ -44,10 +44,6 @@ button{
     border: 2px solid black;
 }
 
-.message{
-    font-size: xx-large;
-}
-
 .winner{
     text-align: center;
     font-size: 40px;
